@@ -4,7 +4,7 @@
 
 class Student:
 
-    def __init__(self, name, age, gender):
+    def __init__(self, name, age, gender, weight):
 
         # Store the name inside this student object
         self.name = name
@@ -12,6 +12,9 @@ class Student:
         self.age = age
 
         self.gender = gender
+        self.weight = weight
+
+    
 
 
     def intro(self):
